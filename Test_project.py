@@ -15,3 +15,5 @@ def test_trip_length():
   result = trip_length()
 
   assert result == 14
+
+
