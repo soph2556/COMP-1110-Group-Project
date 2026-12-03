@@ -27,4 +27,26 @@ def add_activity():
     return activities
     #returns the completed list of activities
 
+# Makayla
+from datetime import datetime
 
+def trip_length():
+  """ This function calculates how long the trip will be """
+  
+  departure = input("Enter the departure date (YYY-MM-DD): ")
+  #asks the user their departure date
+
+  returning = input ("Enter the return date (YYY-MM-DD): ")
+  #asks the user their return date
+
+  departure_date = datetime.striptime (departure, "%Y-%m-%d")
+  #converts the string into a datetime object in the format of Y, M, D
+
+  return_date = datetime.striptime (returning, "%Y-%m-%d")
+  #converts the string into a datetime object in the format of Y, M, D
+
+  days = (return_date - departure_date).days
+  #subtracts the departure date from the return date to get the total days
+
+  return days
+  #returns the length of the trip
