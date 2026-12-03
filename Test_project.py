@@ -16,4 +16,16 @@ def test_trip_length():
 
   assert result == 14
 
+# Makayla
 
+def test_total_cost():
+  """ This function tests the total_cost function """
+
+  flight = 800
+  activities = [250, 200, 300]
+  food = 400
+  souvenirs = 100
+
+  result = total_cost(flight, activities, food, souvenirs_discount)
+
+  assert result == 2000
