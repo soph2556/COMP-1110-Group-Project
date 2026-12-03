@@ -28,6 +28,7 @@ def add_activity():
     #returns the completed list of activities
 
 # Makayla
+
 from datetime import datetime
 
 def trip_length():
@@ -50,6 +51,19 @@ def trip_length():
 
   return days
   #returns the length of the trip
+
+# Makayla
+
+def total_cost(flight, activities, food, souvenirs_discount):
+  """ This function calculates the total cost of the trip """
+
+  activity_total = sum(activites)
+  #totals the costs of all activites
+
+  total = (flight, activitity_total, food, souvenirs_discount)
+
+  return total
+  #returns the total cost of the trip
 
 # Stephanie 
 continent_countries = {
