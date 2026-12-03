@@ -50,3 +50,102 @@ def trip_length():
 
   return days
   #returns the length of the trip
+
+# Stephanie 
+continent_countries = {
+    "Africa": ["Ghana", "Egypt", "Morocco", "South Africa"],
+    "Asia": ["Japan", "China", "Thailand", "India"],
+    "Europe": ["France", "Italy", "Spain", "Germany"],
+    "North America": ["Canada", "USA", "Mexico"],
+    "South America": ["Brazil", "Panama", "Chile"],
+    "Australia": ["Australia"],
+    "Antarctica": []
+}
+
+# Choose a continent
+def continents_desire():
+
+  """ This function will tell which continent the user wants to visit """
+  continents = list(continent_countries.keys())
+  continent = ""
+
+  while continent not in continents:
+        continent = input("Which continent would you like to visit? ").title()
+
+        if continent not in continents:
+            print("Invalid answer! Try another continent.")
+  print("You have chosen:", continent)
+  return continent
+
+# Create and show the country list
+def add_country_list(continent):
+  """ This function will add the desired countries to the a list """
+  countries = []
+    # how many countries are available
+  available_countries = len(continent_countries[continent])
+
+  number = int(input(f"How many countries would you like to visit? (1-{available_countries}): "))
+    # validate the number of coutnries
+  while number < 1 or number > available_countries:
+        print("Invalid number! Please choose between 1 and", available_countries)
+
+        number = int(input("How many countries would you like to "))
+
+    # Ask the traveler to enter countries
+  while len(countries) < number:
+        country = input("Enter a country: ").strip().title()
+
+        if country in continent_countries[continent]:
+            if country not in countries:
+                countries.append(country)
+                print(country, "has been added to your list! ")
+
+            else:
+                print("You have already added this country!")
+        else:
+            print("This country does not belong to", continent)
+            print("Please try another country.")
+   # final travel plan
+  print("\n========== YOUR TRAVEL PLAN ==========")
+  print("Selected continent:", continent)
+
+  print("\nCountries you want to visit:")
+
+  for i in range(len(countries)):
+        print(i + 1, ".", countries[i])
+
+  print("\nTotal countries:", len(countries))
+  print("======================================")
+
+  return countries
+
+
+# main program
+
+continent = continents_desire()
+
+countries = add_country_list(continent) 
+
+# Calculate souvenir discounts
+def souvenirs_discount():
+  """ This function will add and calculate how many souvenirs the user wants to buy and the discount depending of the quantity """
+  quantity = int(input("How many souvenirs are you buying? "))
+
+  original_price = 5.00 * quantity
+  if quantity >= 10:
+    percent = 15
+  elif quantity >= 5:
+    percent = 10
+  else:
+    percent = 0
+  discount = original_price * (percent / 100)
+  final_price = original_price - discount
+
+  print("\nNumber of souvernirs:",quantity)
+  print(f"Original price: ${original_price:.2f}")
+  print(f"Discount ({percent}%): ${discount:.2f}")
+  print(f"Final price: ${final_price:.2f}")
+
+  return final_price
+total = souvenirs_discount()
+print(f"Total: ${total:.2f}")
