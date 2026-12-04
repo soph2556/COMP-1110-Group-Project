@@ -144,7 +144,9 @@ countries = add_country_list(continent)
 def souvenirs_discount():
   """ This function will add and calculate how many souvenirs the user wants to buy and the discount depending of the quantity """
   quantity = int(input("How many souvenirs are you buying? "))
-
+if quantity <= 0:
+  print(" Please enter a quantity greater than zero")
+  return 0
   original_price = 5.00 * quantity
   if quantity >= 10:
     percent = 15
