@@ -29,3 +29,43 @@ def test_total_cost():
   result = total_cost(flight, activities, food, souvenirs_discount)
 
   assert result == 2000
+
+
+# tests 
+
+def test_flight_calculator():
+  # For one flight
+  cost = 700
+  hours = 10
+  total_cost = 700
+
+  assert cost == 700
+  assert hours == 10
+  assert total_cost == 700
+
+  # For multiple flights
+  cost = 700 + 700
+  hours = 10 + 10
+  assert total_cost == 1400
+  assert total_hours == 20
+  # For zero flights 
+  assert total_cost == 0 , "No flight were taken"
+  assert total_hours == 0, "No total hours, since there are no flights"
+  
+test_flight_calculator()
+
+
+def test_food_picker():
+  amount_people = 3 
+  cuisine =  ["French", "Japanese", "Filipino"]
+
+  assert amount_people == 3
+  assert cuisine == ["French", "Japanese", "Filipino"] # Check that it matches the list that is entered 
+
+  
+  assert len(cuisine) == amount_people # checks the amount of people is the same length as the list
+
+  assert len(cuisine) > 0 # checks if there is actual cuisine options stored by the user 
+  
+test_food_picker()
+
