@@ -20,7 +20,13 @@
 Makayla
 1. Function add_activity(): adds a new activity to the itineary
 2. Function trip_length(): calculates how many days the trip will be
-3. Function total_cost(): calculates the total cost of the trip by adding all the expenses 
+3. Function total_cost(): calculates the total cost of the trip by adding all the expenses
+
+Lara Maclang
+1. Function flight_caluclator(): asks the user for input for flight hours for a round trip and returns and prints out the total of flights and total hours you are flying. 
+2. Function food_picker(): takes everyone's answer from a food file of their favourite cuisine, stores it in a list and randomizes which cuisine they eat that day based on its index position.  
+3. Function budget_split(): stores the name of the person their individual budget in a dictionary and the value is then split equall to return the the overall budget for the trip if they so choose. If not the name and the individual cost is returned instead. 
+
 
 ## Sources
 
