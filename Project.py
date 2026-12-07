@@ -165,3 +165,74 @@ if quantity <= 0:
   return final_price
 total = souvenirs_discount()
 print(f"Total: ${total:.2f}")
+
+
+
+
+
+def budget_split():
+  """ Stores the name and each persons budget in a dictionary."""
+  person_budget = {}
+  amount_people = int(input("How many people are going to be in the trip? "))
+  question = input("Will you be splitting the budget in equally? ").lower()
+  
+  total_budget = 0
+
+  if question == "yes":
+    for budgets in range(amount_people):
+      name = input("What is your name? ")
+      budget = float(input("What is your budget for the trip? "))
+      person_budget[name] = budget
+      total_budget = total_budget + budget
+
+    print(f"The total budget is {total_budget}")
+    return total_budget/amount_people
+    
+  else:
+      for budgets in range(amount_people):
+        name = input("What is your name? ")
+        budget = float(input("What is your budget for the trip? "))
+
+        person_budget[name] = budget
+        print(f"{name} budget is {budget}")
+      return person_budget
+  
+  result = budget_split()
+  print(result)
+
+import random
+def food():
+    """ Stores user input and what cuisine they would like to eat and randomizes and decides which cuisine they should eat that day!"""
+    amount_people = int(input("How many people are going to be in the trip? "))
+    cuisine = [] # stores the user input.
+    for food in range(amount_people):
+        user_cuisine = input("What cuisine would you like to eat? ")
+        cuisine.append(user_cuisine)
+    random_food = random.randint(0, len(cuisine) - 1)
+    food_winner = cuisine[random_food]
+    return food_winner
+
+food_winner = food()
+print(f"You should eat {food_winner} food today!")
+
+
+def flight():
+    """ Stores user input total flight hours and times and returns the total sum of flights and cost to the user """
+    flight_amount = int(input("How many flights are you going to do? "))
+
+    total_cost = 0 # stores the total cost of the flights
+    total_hours = 0 # stores the total hours of all flights
+
+# loops through each element
+    for flight in range(flight_amount):
+
+        hours = float(input("How long will the flight be? ")) # Asks the user over and over until all flights are entered and cost are entered
+        cost = float(input("How much will the flight cost? "))
+        total_cost = total_cost + cost
+        total_hours = total_hours + hours
+    return total_cost, total_hours
+
+total_cost, total_hours = flight()
+
+print(f"The total cost of your flight: {total_cost:.2f} and the total length of your flight combined: {total_hours} hours")
+
