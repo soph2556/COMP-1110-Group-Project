@@ -53,6 +53,7 @@ def test_flight_calculator():
   assert total_hours == 0, "No total hours, since there are no flights"
   
 test_flight_calculator()
+print("Test Passed")
 
 
 def test_food_picker():
@@ -68,6 +69,7 @@ def test_food_picker():
   assert len(cuisine) > 0 # checks if there is actual cuisine options stored by the user 
   
 test_food_picker()
+print("Test Passed")
 
 
 def test_budget_split():
@@ -93,7 +95,6 @@ def test_budget_split():
   assert person_budget == {"Lara": 500, "Katie": 700} 
   assert len (person_budget) == 2
 
-
-  test_budget_split()
-
+test_budget_split()
+print("Test passed")
   
