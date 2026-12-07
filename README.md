@@ -29,6 +29,10 @@ Lara Maclang
 2. Function food_picker(): takes everyone's answer from a food file of their favourite cuisine, stores it in a list and randomizes which cuisine they eat that day based on its index position.  
 3. Function budget_split(): stores the name of the person their individual budget in a dictionary and the value is then split equall to return the the overall budget for the trip if they so choose. If not the name and the individual cost is returned instead. 
 
+Stephanie
+1. Function continents_desire(): allows the traveller to choose a continent they would like to visit and vilidates their selection
+2. Function add_country_list(): allows the traveller to select countries within the chosen continent, validates the choices, and creates a personalized country list.
+3. Function souvenirs_discount(): calculates the total cost of souvenirs and applies a discount depending on the quantity purchased.     
 
 ## Sources
 
