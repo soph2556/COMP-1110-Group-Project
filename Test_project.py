@@ -97,4 +97,74 @@ def test_budget_split():
 
 test_budget_split()
 print("Test passed")
+
+# Stephanie
+def test_continents_desire():
+
+    # Test a valid continent
+    result = continents_desire("Europe")
+    assert result == "Europe"
+
+    # Test another valid continent
+    result = continents_desire("Africa")
+    assert result == "Africa"
+
+    # Test an invalid continent
+    result = continents_desire("Atlantis")
+    assert result == None
+
+    print("Continents test passed!")
+
+def test_add_country_list():
   
+    # Test valid countries
+  result = add_country_list("Europe", ["France", "Italy"])
+
+  assert result == ["France", "Italy"]
+
+    # Test countries from different continents
+  result = add_country_list("Europe", ["France", "Japan"])
+
+  assert result == ["France"]
+
+    # Test duplicate countries
+  result = add_country_list("Asia", ["Japan", "Japan", "China"])
+
+  assert result == ["Japan", "China"]
+
+    # Test invalid continent
+  result = add_country_list("Atlantis", ["France"])
+
+  assert result == []
+
+    # Test empty country list
+  result = add_country_list("Europe", [])
+
+  assert result == []
+
+  print("Country list test passed!")
+
+
+
+test_continents_desire()
+test_add_country_list()
+
+print("All tests passed succesfully")
+
+def test_souvenirs_discount():
+    """This function tests the souvenirs_discount function"""
+
+    quantity = 5
+
+    result = souvenirs_discount(quantity)
+
+    assert result == 22.50
+
+    print("Test passed!")
+
+test_souvenirs_discount()
+
+  
+
+
+
