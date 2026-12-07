@@ -77,77 +77,96 @@ continent_countries = {
 }
 
 # Choose a continent
-def continents_desire():
+def continents_desire(continent):
 
   """ This function will tell which continent the user wants to visit """
   continents = list(continent_countries.keys())
-  continent = ""
+  continent = continent.strip().title()
 
-  while continent not in continents:
-        continent = input("Which continent would you like to visit? ").title()
-
-        if continent not in continents:
-            print("Invalid answer! Try another continent.")
-  print("You have chosen:", continent)
-  return continent
+  if continent in continents:
+    return continent
+  else:
+      return None
 
 # Create and show the country list
-def add_country_list(continent):
-  """ This function will add the desired countries to the a list """
-  countries = []
-    # how many countries are available
-  available_countries = len(continent_countries[continent])
+def add_country_list(continent, countries):
+    if continent not in continent_countries:
+        return []
 
-  number = int(input(f"How many countries would you like to visit? (1-{available_countries}): "))
-    # validate the number of coutnries
-  while number < 1 or number > available_countries:
-        print("Invalid number! Please choose between 1 and", available_countries)
+    available_countries = continent_countries[continent]
 
-        number = int(input("How many countries would you like to "))
+    selected_countries = []
 
-    # Ask the traveler to enter countries
-  while len(countries) < number:
+    if len(countries) < 1 or len(countries) > len(available_countries):
+        return []
+
+    for country in countries:
+        country = country.strip().title()
+
+        if country in available_countries and country not in selected_countries:
+            selected_countries.append(country)
+
+    return selected_countries
+
+
+# Main program: collect traveller's answers
+continent = ""
+
+while continent is None or continent == "":
+    answer = input("Which continent would you like to visit? ")
+    continent = continents_desire(answer)
+
+    if continent is None:
+        print("Invalid answer! Try another continent.")
+
+print("You have chosen:", continent)
+
+available = continent_countries[continent]
+
+if not available:
+    print("There are no countries available to visit in this continent.")
+else:
+    number = int(input(
+        f"How many countries would you like to visit? (1-{len(available)}): "
+    ))
+
+    while number < 1 or number > len(available):
+        print("Invalid number!")
+        number = int(input("Please enter a valid number: "))
+
+    countries_to_visit = []
+
+    while len(countries_to_visit) < number:
         country = input("Enter a country: ").strip().title()
 
-        if country in continent_countries[continent]:
-            if country not in countries:
-                countries.append(country)
-                print(country, "has been added to your list! ")
-
+        if country in available:
+            if country not in countries_to_visit:
+                countries_to_visit.append(country)
+                print(country, "has been added to your list!")
             else:
                 print("You have already added this country!")
         else:
             print("This country does not belong to", continent)
-            print("Please try another country.")
-   # final travel plan
-  print("\n========== YOUR TRAVEL PLAN ==========")
-  print("Selected continent:", continent)
 
-  print("\nCountries you want to visit:")
+    print("\n========== YOUR TRAVEL PLAN ==========")
+    print("Selected continent:", continent)
 
-  for i in range(len(countries)):
-        print(i + 1, ".", countries[i])
+    for i, country in enumerate(countries_to_visit, start=1):
+        print(i, ".", country)
 
-  print("\nTotal countries:", len(countries))
-  print("======================================")
-
-  return countries
-
-
-# main program
-
-continent = continents_desire()
-
-countries = add_country_list(continent) 
+    print("Total countries:", len(countries_to_visit))
+    print("======================================")
+  
 
 # Calculate souvenir discounts
-def souvenirs_discount():
+def souvenirs_discount(quantity):
   """ This function will add and calculate how many souvenirs the user wants to buy and the discount depending of the quantity """
-  quantity = int(input("How many souvenirs are you buying? "))
-if quantity <= 0:
-  print(" Please enter a quantity greater than zero")
-  return 0
+
+  if quantity <= 0:
+      print("Please enter a quantity greater than zero.")
+      return 0
   original_price = 5.00 * quantity
+
   if quantity >= 10:
     percent = 15
   elif quantity >= 5:
@@ -163,8 +182,8 @@ if quantity <= 0:
   print(f"Final price: ${final_price:.2f}")
 
   return final_price
-total = souvenirs_discount()
-print(f"Total: ${total:.2f}")
+quantity = int(input("How many souvenirs are you buying --> "))
+souvenirs_discount(quantity)
 
 
 
