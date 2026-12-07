@@ -6,6 +6,8 @@
 
 ## Description
 
+Interactive app to help organize a trip itenerary in order to make trip planning easier, organized and fun!
+
 ## The files
 
 ## Design decisions
