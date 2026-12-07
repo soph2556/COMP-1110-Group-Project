@@ -69,3 +69,31 @@ def test_food_picker():
   
 test_food_picker()
 
+
+def test_budget_split():
+
+  # 2 person budget split equally 
+
+  person_budget = {"Lara": 500, "Katie": 700}
+  total_budget = 1200
+  per_person = 600
+
+  assert person_budget == {"Lara": 500, "Katie": 700}
+  assert len (person_budget) == 2
+
+  total_budget = 700 + 500 / 2
+  assert total_budget == 1200
+  assert per_person == 600
+
+
+  # 2 person unequal budget 
+
+  person_budget = {"Lara": 500, "Katie": 700}
+  total_budget = 500 + 700
+  assert person_budget == {"Lara": 500, "Katie": 700} 
+  assert len (person_budget) == 2
+
+
+  test_budget_split()
+
+  
