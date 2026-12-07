@@ -201,7 +201,7 @@ def budget_split():
   print(result)
 
 import random
-def food():
+def food_picker():
     """ Stores user input and what cuisine they would like to eat and randomizes and decides which cuisine they should eat that day!"""
     amount_people = int(input("How many people are going to be in the trip? "))
     cuisine = [] # stores the user input.
@@ -216,7 +216,7 @@ food_winner = food()
 print(f"You should eat {food_winner} food today!")
 
 
-def flight():
+def flight_calcultor():
     """ Stores user input total flight hours and times and returns the total sum of flights and cost to the user """
     flight_amount = int(input("How many flights are you going to do? "))
 
