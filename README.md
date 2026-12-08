@@ -22,9 +22,15 @@ Makayla
 3. This functions calculates the total cost of the trip by first summing the costs of all the activities into one variable using sum(). It then adds the activity total to the other trip expenses including flights, food, and souvenirs, to calculate the overall trip cost. Finally, the function returns the total cost. 
 
 Lara's Design Decision
-1. the flight_calculator function uses, the built in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calulated. This uses a for loop that is based on the flight amount that is entered. 
-2.
-3.
+1. The budget_split calculator uses a dictionary to store the person's name as the key and their budget as the value. All prompts are converted to the appropriate class type and the total budget is stored in a variable. If the user types that they will split their overall budget equally, as a trip expenses pool, it will average out what each person can spend on the trip; if they type anything else such as no, it will print out each person's individual budget. Both conditions look through the dictionary to access the accumulated budget.
+
+
+2. Function food_picker uses import random, then uses function input(), of the amount of people in the trip and asks for the cuisine they would like to eat. The cuisine is stored in a list and a for loops is used to loop through the amount of people. Then using randint, it randomizes between whichever index it chooses to pick a cuisine winner. 
+
+3.)The flight_calculator function uses the built-in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calculated. This uses a for loop that is based on the flight amount that is entered. The overall flight lenght and costs will be printed and returned. 
+
+
+
 Stephanie
 1. This dictionary stores continents as keys and their countries as values. A dictionary was used to organize the information and easily access countries based on the selected countries. Lists were used because each continent can have multiple countries. Also, the function checks whether the user's continent choice is valid. It uses .strip.title() to remove extra spaces and capitalize the answer. An if statement checks whether the continent exists and returns it if valid, otherwise it returns None. 
 2. The function creates a list of the selected countries. It checks whether the continent and number of countries are valid before using a (for) loop to check each country. The .append() function adds valid countries while preventing duplication. The main code for the countries and continents uses (while) loops to collect valid continents and countries choices. (if) statements prevent invalid or repeated selections. Finally, a loop displays the selected countries using enumerate() to number them.
@@ -36,7 +42,7 @@ To run the test functions, open a terminal in the project folder and enter pytes
 
 ## Known limitations
 
-The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. It is limited to only certain countries and will not work for individuals who are wanting to travel outside the predetermined list of locations. It is also limited to a single souvenir price as well as only specific food cuisines, which does not allow for individual preferences. Finally, errors may arise from incorrectly entered input as some functions use exact formats. 
+The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. It is limited to only certain countries and will not work for individuals who are wanting to travel outside the predetermined list of locations. It is also limited to a single souvenir price as well as only specific food cuisines, which does not allow for individual preferences. Finally, errors may arise from incorrectly entered input as some functions use exact formats. Furthermore, the code also does not account for multicontinental, for example if you wanted to from North America to South America.
 
 
 ## Individual contributions
