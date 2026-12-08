@@ -65,7 +65,7 @@ def total_cost(flight, activities, food, souvenirs_discount):
   return total
   #returns the total cost of the trip
 
-# Stephanie 
+# Stephanie function's
 continent_countries = {
     "Africa": ["Ghana", "Egypt", "Morocco", "South Africa"],
     "Asia": ["Japan", "China", "Thailand", "India"],
