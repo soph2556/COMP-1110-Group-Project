@@ -10,7 +10,16 @@ Interactive app to help organize a trip itenerary in order to make trip planning
 
 ## The files
 
+Project.py
+Test_project.py
+
 ## Design decisions
+Makayla
+1. This function allows for the user to add activities to the trip itinerary by first creating an empty dictionary as the information obtained from the user will consist of a key and a value. Next, a while loop was created that within uses the input functions asks the user about their activity and then stores that information as an object using .append. It contains an if statement that asks if more activities wants to be added and breaks the code if not. A while loop was used because we do not know how many activities the user will want added to their itinerary and it allows for them to do as many they wish until they decide they are done. Finally, the function returns the activities object so that all the provided information is saved.
+
+2. This function calculates the length of the trip in days by using the input function to collect the departure and return date from the user. The datetime.strptime function is used to convert the string into a datetime object as it will return the string in the format of year, month, day. The return date is subtracted from the departure date using .days to get a returned answer in days. Lastly, the function returns the days object to save the information.
+
+3. This functions calculates the entire cost of the trip by summing all activities into one object then adding it to the other objects which includes the flight, food, and souvenirs. The function returns the total object to save the information in the code.
 
 ## How to run it
 
