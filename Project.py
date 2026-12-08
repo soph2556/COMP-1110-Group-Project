@@ -235,7 +235,7 @@ print(f"You should eat {food_winner} food today!")
 
 # Lara Maclang's functions
 
-def flight_calcultor():
+def flight_calculator():
     """ Stores user input total flight hours and times and returns the total sum of flights and cost to the user """
     flight_amount = int(input("How many flights are you going to do? "))
 
