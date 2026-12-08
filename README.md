@@ -2,7 +2,7 @@
 
 #### Interactive app:
 #### Team: Stephanie Silva, Lara Maclang, Makayla Miller - COMP 1110, Fall 2026
-#### Repository:
+#### Repository: https://github.com/soph2556/COMP-1110-Group-Project 
 
 
 ## Description
