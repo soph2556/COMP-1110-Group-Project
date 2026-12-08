@@ -246,7 +246,7 @@ def flight_calcultor():
     for flight in range(flight_amount):
 
         hours = float(input("How long will the flight be? ")) # Asks the user over and over until all flights are entered and cost are entered
-        cost = float(input("How much will the flight cost? "))
+        cost = float(input("How much will the flight cost? ")) # Same with the costs. 
         total_cost = total_cost + cost
         total_hours = total_hours + hours
     return total_cost, total_hours
@@ -257,6 +257,5 @@ print(f"The total cost of your flight: {total_cost:.2f} and the total length of 
 
 
 
-  test_budget_split()
 
   
