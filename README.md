@@ -11,8 +11,7 @@ Interactive app to help organize a trip itenerary in order to make trip planning
 
 ## The files
 
-Project.py
-Test_project.py
+Project.py and Test_project.py
 
 ## Design decisions
 Makayla
