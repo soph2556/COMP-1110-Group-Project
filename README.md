@@ -25,6 +25,10 @@ Lara's Design Decision
 1. the flight_calculator function uses, the built in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calulated. This uses a for loop that is based on the flight amount that is entered. 
 2.
 3.
+Stephanie
+1. This dictionary stores continents as keys and their countries as values. A dictionary was used to organize the information and easily access countries based on the selected countries. Lists were used because each continent can have multiple countries. Also, the function checks whether the user's continent choice is valid. It uses .strip.title() to remove extra spaces and capitalize the answer. An if statement checks whether the continent exists and returns it if valid, otherwise it returns None. 
+2. The function creates a list of the selected countries. It checks whether the continent and number of countries are valid before using a (for) loop to check each country. The .append() function adds valid countries while preventing duplication. The main code for the countries and continents uses (while) loops to collect valid continents and countries choices. (if) statements prevent invalid or repeated selections. Finally, a loop displays the selected countries using enumerate() to number them.
+3.   This function calculates the souvenir cost and discount. If statements determine the discount based on quantity purchased. It then calculates and displays the original prices, discount, and final price before returning the final cost.
 
 ## How to run the tests
 
