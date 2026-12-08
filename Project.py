@@ -195,6 +195,10 @@ def budget_split():
   
   total_budget = 0
 
+  if amount_people <= 0:
+    print("Invalid, enter a number greater than zero.")
+    return 0 
+
   if question == "yes":
     for budgets in range(amount_people):
       name = input("What is your name? ")
@@ -202,8 +206,8 @@ def budget_split():
       person_budget[name] = budget
       total_budget = total_budget + budget
 
-    print(f"The total budget is {total_budget}")
-    return total_budget/amount_people
+  print(f"The total budget is {total_budget}")
+  return total_budget/amount_people
     
   else:
       for budgets in range(amount_people):
@@ -212,7 +216,7 @@ def budget_split():
 
         person_budget[name] = budget
         print(f"{name} budget is {budget}")
-      return person_budget
+  return person_budget
   
   result = budget_split()
   print(result)
@@ -223,15 +227,21 @@ def food_picker():
     """ Stores user input and what cuisine they would like to eat and randomizes and decides which cuisine they should eat that day!"""
     amount_people = int(input("How many people are going to be in the trip? "))
     cuisine = [] # stores the user input.
+
+  if amount_people <= 0:
+    print("Invalid please enter a valid number.")
     for food in range(amount_people):
         user_cuisine = input("What cuisine would you like to eat? ")
         cuisine.append(user_cuisine)
+      
     random_food = random.randint(0, len(cuisine) - 1)
     food_winner = cuisine[random_food]
     return food_winner
 
-food_winner = food()
+food_winner = food_picker()
 print(f"You should eat {food_winner} food today!")
+
+print(food_winner)
 
 # Lara Maclang's functions
 
@@ -251,11 +261,10 @@ def flight_calculator():
         total_hours = total_hours + hours
     return total_cost, total_hours
 
-total_cost, total_hours = flight()
-
 print(f"The total cost of your flight: {total_cost:.2f} and the total length of your flight combined: {total_hours} hours")
 
+flight = flight_calculator()
 
-
+print(flight)
 
   
