@@ -2,7 +2,7 @@
 
 #### Interactive app:
 #### Team: Stephanie Silva, Lara Maclang, Makayla Miller - COMP 1110, Fall 2026
-#### Repository: https://github.com/soph2556/COMP-1110-Group Project/blob/8c7c6dc7ed3d315f510e1d67ff267382933f2cac/README.md
+#### Repository:
 
 
 ## Description
@@ -32,7 +32,7 @@ To run the test functions, open a terminal in the project folder and enter pytes
 
 ## Known limitations
 
-The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. 
+The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. It is limited to only certain countries and will not work for individuals who are wanting to travel outside the predetermined list of locations. It is also limited to a single souvenir price as well as only specific food cuisines, which does not allow for individual preferences. Finally, errors may arise from incorrectly entered input as some functions use exact formats.
 
 ## Individual contributions
 Makayla
