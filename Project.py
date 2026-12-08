@@ -54,13 +54,13 @@ def trip_length():
 
 # Makayla
 
-def total_cost(flight, activities, food, souvenirs_discount):
+def total_cost(flight_calculator, activities, food_picker, souvenirs_discount):
   """ This function calculates the total cost of the trip """
 
   activity_total = sum(activites)
   #totals the costs of all activites
 
-  total = (flight, activitity_total, food, souvenirs_discount)
+  total = (flight_calculator, activitity_total, food_picker, souvenirs_discount)
 
   return total
   #returns the total cost of the trip
