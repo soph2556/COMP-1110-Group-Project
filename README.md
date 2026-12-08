@@ -7,7 +7,7 @@
 
 ## Description
 
-Interactive app to help organize a trip itenerary in order to make trip planning easier, organized, and fun! 
+Interactive app to help organize a trip itenerary in order to make trip planning easier, organized, and fun! Interactive app using the fucntions is used by Google AI studio: 
 
 ## The files
 
@@ -22,7 +22,7 @@ Makayla
 3. This functions calculates the total cost of the trip by first summing the costs of all the activities into one variable using sum(). It then adds the activity total to the other trip expenses including flights, food, and souvenirs, to calculate the overall trip cost. Finally, the function returns the total cost. 
 
 Lara's Design Decision
-1. the flight_calculator function uses, the built in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calulated. 
+1. the flight_calculator function uses, the built in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calulated. This uses a for loop that is based on the flight amount that is entered. 
 2.
 3.
 
