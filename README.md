@@ -27,7 +27,7 @@ Lara's Design Decision
 
 2. Function food_picker uses import random, then uses function input(), of the amount of people in the trip and asks for the cuisine they would like to eat. The cuisine is stored in a list and a for loops is used to loop through the amount of people. Then using randint, it randomizes between whichever index it chooses to pick a cuisine winner. 
 
-3.)The flight_calculator function uses the built-in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calculated. This uses a for loop that is based on the flight amount that is entered. The overall flight lenght and costs will be printed and returned. 
+3. The flight_calculator function uses the built-in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calculated. This uses a for loop that is based on the flight amount that is entered. The overall flight lenght and costs will be printed and returned. 
 
 
 
