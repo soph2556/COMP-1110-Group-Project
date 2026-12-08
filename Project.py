@@ -185,9 +185,7 @@ def souvenirs_discount(quantity):
 quantity = int(input("How many souvenirs are you buying --> "))
 souvenirs_discount(quantity)
 
-
-
-
+# Lara Maclang's functions
 
 def budget_split():
   """ Stores the name and each persons budget in a dictionary."""
@@ -219,6 +217,7 @@ def budget_split():
   result = budget_split()
   print(result)
 
+# Lara Maclang's functions
 import random
 def food_picker():
     """ Stores user input and what cuisine they would like to eat and randomizes and decides which cuisine they should eat that day!"""
@@ -234,6 +233,7 @@ def food_picker():
 food_winner = food()
 print(f"You should eat {food_winner} food today!")
 
+# Lara Maclang's functions
 
 def flight_calcultor():
     """ Stores user input total flight hours and times and returns the total sum of flights and cost to the user """
