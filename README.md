@@ -7,11 +7,11 @@
 
 ## Description
 
-Interactive app to help organize a trip itenerary in order to make trip planning easier, organized and fun! 
+Interactive app to help organize a trip itenerary in order to make trip planning easier, organized, and fun! 
 
 ## The files
 
-Project.py and Test_project.py
+Project.py and Test_project.py, no external txt files ended up being used in the project 
 
 ## Design decisions
 Makayla
@@ -21,17 +21,19 @@ Makayla
 
 3. This functions calculates the total cost of the trip by first summing the costs of all the activities into one variable using sum(). It then adds the activity total to the other trip expenses including flights, food, and souvenirs, to calculate the overall trip cost. Finally, the function returns the total cost. 
 
-## How to run it
-
-To run our program, open the project folder in Python and run the project.py file.
+Lara's Design Decision
+1. the flight_calculator function uses, the built in input function to ask the user the number of flights, the costs and each individual flight length. Since the answer is a type string, it gets converted to a class int and class float respectively in order to be a stored value and to be calulated. 
+2.
+3.
 
 ## How to run the tests
 
-To run the test functions, open a terminal in the project folder and enter pytest test_project.py.
+To run the test functions, open a terminal in the project folder and enter pytest test_project.py. To run our program, open the project folder in Python and run the project.py file. Depending on which function you use, several prompts (inputs) will pop up to store the information we prompted. 
 
 ## Known limitations
 
-The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. It is limited to only certain countries and will not work for individuals who are wanting to travel outside the predetermined list of locations. It is also limited to a single souvenir price as well as only specific food cuisines, which does not allow for individual preferences. Finally, errors may arise from incorrectly entered input as some functions use exact formats.
+The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. It is limited to only certain countries and will not work for individuals who are wanting to travel outside the predetermined list of locations. It is also limited to a single souvenir price as well as only specific food cuisines, which does not allow for individual preferences. Finally, errors may arise from incorrectly entered input as some functions use exact formats. 
+
 
 ## Individual contributions
 Makayla
@@ -45,7 +47,7 @@ Lara Maclang
 3. Function budget_split(): stores the name of the person their individual budget in a dictionary and the value is then split equall to return the the overall budget for the trip if they so choose. If not the name and the individual cost is returned instead. 
 
 Stephanie
-1. Function continents_desire(): allows the traveller to choose a continent they would like to visit and vilidates their selection
+1. Function continents_desire(): allows the traveller to choose a continent they would like to visit and validates their selection
 2. Function add_country_list(): allows the traveller to select countries within the chosen continent, validates the choices, and creates a personalized country list.
 3. Function souvenirs_discount(): calculates the total cost of souvenirs and applies a discount depending on the quantity purchased.     
 
