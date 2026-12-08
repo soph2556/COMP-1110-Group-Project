@@ -26,7 +26,7 @@ def test_total_cost():
   food = 400
   souvenirs = 100
 
-  result = total_cost(flight, activities, food, souvenirs_discount)
+  result = total_cost(flight_calculator, activities, food_picker, souvenirs_discount)
 
   assert result == 2000
 
