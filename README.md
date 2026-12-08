@@ -7,7 +7,7 @@
 
 ## Description
 
-Interactive app to help organize a trip itenerary in order to make trip planning easier, organized, and fun! Interactive app using the fucntions is used by Google AI studio: 
+Interactive app to help organize a trip itenerary in order to make trip planning easier, organized, and fun! Interactive app using the fucntions is used by Google AI studio: https://ai.studio/apps/b68355e6-0202-4d17-81d0-93f8def88b1b 
 
 ## The files
 
