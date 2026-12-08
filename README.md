@@ -2,11 +2,12 @@
 
 #### Interactive app:
 #### Team: Stephanie Silva, Lara Maclang, Makayla Miller - COMP 1110, Fall 2026
-#### Repository: 
+#### Repository: https://github.com/soph2556/COMP-1110-Group Project/blob/8c7c6dc7ed3d315f510e1d67ff267382933f2cac/README.md
+
 
 ## Description
 
-Interactive app to help organize a trip itenerary in order to make trip planning easier, organized and fun!
+Interactive app to help organize a trip itenerary in order to make trip planning easier, organized and fun! 
 
 ## The files
 
@@ -15,17 +16,23 @@ Test_project.py
 
 ## Design decisions
 Makayla
-1. This function allows for the user to add activities to the trip itinerary by first creating an empty dictionary as the information obtained from the user will consist of a key and a value. Next, a while loop was created that within uses the input functions asks the user about their activity and then stores that information as an object using .append. It contains an if statement that asks if more activities wants to be added and breaks the code if not. A while loop was used because we do not know how many activities the user will want added to their itinerary and it allows for them to do as many they wish until they decide they are done. Finally, the function returns the activities object so that all the provided information is saved.
+1. This function allows for the user to add activities to the trip itinerary by first creating an empty list that will store the activities. A while loop is then created that uses input functions to ask the user for the activity name, cost, and day of the trip. This information is stored as a dictionary containing key-value pairs and added to the list using .append(). It contains an if statement that checks whether the user wants to add more activities and breaks the loop if they do not. A while loop is used because we do not know how many activities the user will want added to their itinerary, allowing them to enter as they wish until they decide they are finished. Finally, the function returns the completed list of activities. 
 
-2. This function calculates the length of the trip in days by using the input function to collect the departure and return date from the user. The datetime.strptime function is used to convert the string into a datetime object as it will return the string in the format of year, month, day. The return date is subtracted from the departure date using .days to get a returned answer in days. Lastly, the function returns the days object to save the information.
+2. This function calculates the length of the trip in days by using the input function to collect the departure and return dates from the user. The datetime.strptime() function is used to convert the date string into datetime objects using the specified year-month-day format. The return date is then subtracted from the departure date, and .days extracts the difference in days. Lastly, the function returns the calculated number of days.
 
-3. This functions calculates the entire cost of the trip by summing all activities into one object then adding it to the other objects which includes the flight, food, and souvenirs. The function returns the total object to save the information in the code.
+3. This functions calculates the total cost of the trip by first summing the costs of all the activities into one variable using sum(). It then adds the activity total to the other trip expenses including flights, food, and souvenirs, to calculate the overall trip cost. Finally, the function returns the total cost. 
 
 ## How to run it
 
+To run our program, open the project folder in Python and run the project.py file.
+
 ## How to run the tests
 
+To run the test functions, open a terminal in the project folder and enter pytest test_project.py.
+
 ## Known limitations
+
+The limitations of our program is that it likely does not account for all of the expenses an individual will encounter on their trip such as accommodations and transportation, however the key expenditures are included. 
 
 ## Individual contributions
 Makayla
@@ -45,3 +52,4 @@ Stephanie
 
 ## Sources
 
+This program used the coarse lecture notes and the provided website https://www.py4e.com/html3/ for additional coding information.
