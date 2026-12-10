@@ -34,16 +34,16 @@ from datetime import datetime
 def trip_length():
   """ This function calculates how long the trip will be """
   
-  departure = input("Enter the departure date (YYY-MM-DD): ")
+  departure = input("Enter the departure date (YYYY-MM-DD): ")
   #asks the user their departure date
 
-  returning = input ("Enter the return date (YYY-MM-DD): ")
+  returning = input ("Enter the return date (YYYY-MM-DD): ")
   #asks the user their return date
 
-  departure_date = datetime.striptime (departure, "%Y-%m-%d")
+  departure_date = datetime.strptime (departure, "%Y-%m-%d")
   #converts the string into a datetime object in the format of Y, M, D
 
-  return_date = datetime.striptime (returning, "%Y-%m-%d")
+  return_date = datetime.strptime (returning, "%Y-%m-%d")
   #converts the string into a datetime object in the format of Y, M, D
 
   days = (return_date - departure_date).days
@@ -57,7 +57,7 @@ def trip_length():
 def total_cost(flight_calculator, activities, food_picker, souvenirs_discount):
   """ This function calculates the total cost of the trip """
 
-  activity_total = sum(activites)
+  activity_total = sum(activity["cost"] for activity in activities)
   #totals the costs of all activites
 
   total = (flight_calculator + activitity_total + food_picker + souvenirs_discount)
