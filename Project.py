@@ -60,7 +60,7 @@ def total_cost(flight_calculator, activities, food_picker, souvenirs_discount):
   activity_total = sum(activites)
   #totals the costs of all activites
 
-  total = (flight_calculator, activitity_total, food_picker, souvenirs_discount)
+  total = (flight_calculator + activitity_total + food_picker + souvenirs_discount)
 
   return total
   #returns the total cost of the trip
